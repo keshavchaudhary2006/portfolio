@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-p" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D0B" />
+      <stop offset="55%" stop-color="#171713" />
+      <stop offset="100%" stop-color="#0D0D0B" />
+    </linearGradient>
+    <radialGradient id="glow-p1" cx="0.7" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#FFC857" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFC857" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-p2" cx="0.2" cy="0.75" r="0.5">
+      <stop offset="0%" stop-color="#F5B82E" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F5B82E" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-p)" />
+  <rect width="800" height="450" fill="url(#glow-p1)" />
+  <rect width="800" height="450" fill="url(#glow-p2)" />
+  <g stroke="rgba(255,212,59,0.14)" stroke-width="1.5">
+    <rect x="330" y="36" width="140" height="378" />
+    <rect x="60" y="155" width="680" height="140" />
+    <line x1="400" y1="36" x2="400" y2="414" stroke-dasharray="10 10" />
+    <line x1="60" y1="225" x2="740" y2="225" stroke-dasharray="10 10" />
+  </g>
+  <g font-family="monospace" font-size="10">
+    <rect x="115" y="172" width="96" height="42" rx="6" stroke="#FFD43B" stroke-width="1.5" fill="rgba(255,212,59,0.08)" />
+    <text x="118" y="165" fill="#FFD43B">YOLOv8 STREAM</text>
+
+    <rect x="235" y="236" width="84" height="42" rx="6" stroke="#F5B82E" stroke-width="1.8" fill="rgba(245,184,46,0.14)" />
+    <text x="237" y="230" fill="#FFC857">4-WAY SIGNAL</text>
+
+    <rect x="415" y="88" width="62" height="58" rx="6" stroke="#FFC857" stroke-width="1.5" fill="rgba(255,200,87,0.1)" />
+    <text x="415" y="81" fill="#FFF8E7">WEBSTER</text>
+
+    <rect x="520" y="174" width="128" height="42" rx="6" stroke="#FFD43B" stroke-width="1.5" fill="rgba(255,212,59,0.08)" />
+    <text x="522" y="166" fill="#FFD43B">SOCKET.IO + LEAFLET</text>
+  </g>
+  <circle cx="400" cy="225" r="26" fill="rgba(23,23,19,0.95)" stroke="#FFD43B" stroke-width="2" />
+  <circle cx="400" cy="225" r="9" fill="#FFD43B" />
+  <text x="44" y="52" font-family="monospace" font-size="13" fill="#FFC857" letter-spacing="2.2">PULSEROUTE // STSMS TRAFFIC ORCHESTRATION</text>
+</svg>

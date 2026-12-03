@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-q" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D0B" />
+      <stop offset="50%" stop-color="#171713" />
+      <stop offset="100%" stop-color="#0D0D0B" />
+    </linearGradient>
+    <radialGradient id="glow-q1" cx="0.25" cy="0.3" r="0.55">
+      <stop offset="0%" stop-color="#FFD43B" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#FFD43B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-q2" cx="0.82" cy="0.72" r="0.5">
+      <stop offset="0%" stop-color="#F5B82E" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F5B82E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="line-q" x1="80" y1="225" x2="720" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD43B" />
+      <stop offset="50%" stop-color="#FFC857" />
+      <stop offset="100%" stop-color="#F5B82E" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-q)" />
+  <rect width="800" height="450" fill="url(#glow-q1)" />
+  <rect width="800" height="450" fill="url(#glow-q2)" />
+  <g stroke="rgba(255,248,231,0.04)" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+  <path d="M95 225 H705" stroke="url(#line-q)" stroke-width="2.5" stroke-dasharray="6 6" />
+  <g font-family="monospace" font-size="10.5" fill="#F7F4EA" text-anchor="middle">
+    <rect x="42" y="185" width="128" height="80" rx="12" fill="rgba(23,23,19,0.95)" stroke="#FFD43B" stroke-opacity="0.55" />
+    <text x="106" y="219" fill="#FFD43B" font-weight="bold">DATA FETCHER</text>
+    <text x="106" y="238" fill="#A9A69B" font-size="9">data_fetcher.py</text>
+
+    <rect x="202" y="185" width="136" height="80" rx="12" fill="rgba(23,23,19,0.95)" stroke="#FFC857" stroke-opacity="0.55" />
+    <text x="270" y="219" fill="#FFC857" font-weight="bold">SENTIMENT NLP</text>
+    <text x="270" y="238" fill="#A9A69B" font-size="9">sentiment_analyzer.py</text>
+
+    <rect x="370" y="172" width="152" height="106" rx="14" fill="rgba(23,23,19,0.98)" stroke="#FFD43B" stroke-width="1.6" />
+    <text x="446" y="214" fill="#FFF8E7" font-weight="bold">HYBRID + LSTM</text>
+    <text x="446" y="234" fill="#FFD43B" font-size="9">hybrid_model.py</text>
+    <text x="446" y="250" fill="#A9A69B" font-size="9">backtesting.py</text>
+
+    <rect x="554" y="185" width="196" height="80" rx="12" fill="rgba(23,23,19,0.95)" stroke="#F5B82E" stroke-opacity="0.55" />
+    <text x="652" y="219" fill="#F5B82E" font-weight="bold">FASTAPI + STREAMLIT</text>
+    <text x="652" y="238" fill="#A9A69B" font-size="9">app/api.py · dashboard.py</text>
+  </g>
+  <path d="M55 355 C140 315, 220 385, 310 340 C400 295, 480 375, 570 330 C640 295, 700 325, 745 310" stroke="url(#line-q)" stroke-width="2" fill="none" opacity="0.72" />
+  <text x="44" y="52" font-family="monospace" font-size="13" fill="#FFD43B" letter-spacing="2.5">QUANTARA AI // SENTIMENT ALPHA ENGINE</text>
+</svg>

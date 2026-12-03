@@ -1,26 +1,146 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0D0D0B;
+  --background-secondary: #171713;
+  --foreground: #F7F4EA;
+  --cream: #FFF8E7;
+  --muted: #A9A69B;
+  --border-subtle: #343329;
+  --accent-primary: #FFD43B;
+  --accent-secondary: #F5B82E;
+  --accent-highlight: #FFC857;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #0D0D0B;
+  color: #F7F4EA;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0D0D0B;
+  color: #F7F4EA;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(255, 212, 59, 0.28);
+  color: #FFF8E7;
+}
+
+:focus-visible {
+  outline: 2px solid #FFD43B;
+  outline-offset: 2px;
+}
+
+/* Custom sleek charcoal & gold scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D0B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(255, 212, 59, 0.55), rgba(245, 184, 46, 0.55));
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(255, 212, 59, 0.9), rgba(255, 200, 87, 0.9));
+}
+
+/* Minimal charcoal glassmorphism */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(23, 23, 19, 0.84) 0%,
+    rgba(13, 13, 11, 0.78) 100%
+  );
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+  border: 1px solid #343329;
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 248, 231, 0.06);
+}
+
+.glass-pill {
+  background: rgba(23, 23, 19, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #343329;
+}
+
+/* Subtle architectural grid backdrop */
+.cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 248, 231, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 248, 231, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Golden amber & cream gradient text */
+.text-gradient-electric {
+  background: linear-gradient(120deg, #FFF8E7 0%, #FFD43B 45%, #FFC857 75%, #F5B82E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Soft golden border glow on hover */
+.glow-border {
+  position: relative;
+}
+
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 212, 59, 0.55),
+    rgba(245, 184, 46, 0.25),
+    rgba(255, 200, 87, 0.55)
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.glow-border:hover::before {
+  opacity: 1;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
